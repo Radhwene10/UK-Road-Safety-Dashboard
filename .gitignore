@@ -1,0 +1,18 @@
+# Data: download from the DfT (see README), then regenerate with ETL/main.py
+*.csv
+ETL/cleaned/
+
+# Power BI file is attached to the GitHub Release
+*.pbix
+
+# Archives
+*.zip
+
+# Python
+__pycache__/
+.venv/
+
+# OS and Office temporary files
+desktop.ini
+Thumbs.db
+~$*
